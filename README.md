@@ -1,4 +1,4 @@
-<h1 align="center">Dmitriy — Backend Developer</h1>
+<h1 align="center">Dmitriy — AI Backend Developer</h1>
 <h3 align="center">Python · FastAPI · Telegram Bots & Automation</h3>
 
 <p align="center">
